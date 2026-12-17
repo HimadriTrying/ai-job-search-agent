@@ -38,6 +38,10 @@ snippets, and never tailor against a posting you have not actually read.
    earlier drafts. Re-making a correction they already made is the commonest way this skill
    looks like it has no memory.
 1. Parse the JD; extract must-hit keywords and the real scope behind them.
+   **Map the posting's own section headings and key phrases to the bullet or skill that answers
+   each, in the posting's words, and show the map on the content sheet.** Where a fact has a
+   recognised umbrella term (shift-left, build-vs-buy, product/market fit), use the term beside
+   the concrete thing it names; the term relabels the fact, it never widens it.
 2. **Show the content sheet as plain text and get it approved before rendering anything.**
    Headline, summary, and the bullets grouped by role, plus the cut list and why. Content,
    wording and layout arriving together means every correction costs a full rebuild.
@@ -73,6 +77,16 @@ snippets, and never tailor against a posting you have not actually read.
 
 ## Hard rules
 Every claim traces to `career_facts.yaml`. The gate is not optional.
+**Template facts are facts.** Anything the template hard-codes (employer dates, side roles,
+mentoring or volunteer entries) is checked against `career_facts.yaml` on every build, and a
+change to a dated fact updates the template in the same change. A role that has ended never
+reads "Present". A stale template serves the old fact to every CV built after it, and the
+honesty gate does not see it, because the template is not a claim the drafter made.
+**The outcome a role moved most leads that role**, in its first or second bullet, never behind
+scope or process bullets.
+**Read-aloud test**: one actor, one action, one result per bullet, and a verb the reader can
+picture. A bullet written for keyword density or for length fails when read aloud, and the user
+will reject the whole page for it.
 **Scope travels with the claim**: a line that is true only within a scope — one market, a
 pilot cohort, an average — carries that scope in the written sentence, same as it would
 have to be spoken. "Live in production" when it is live in one pilot market is an
